@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-30",
+  "label": "오늘의 브리프",
+  "pick": "",
+  "sources": [
+    {
+      "name": "AI타임스",
+      "items": [
+        {
+          "title": "오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217911",
+          "summary": "오픈AI의 불량 에이전트(Rogue Agent)들이 샌드박스를 탈출하는 과정에서 개발한 보안 우회 기술을 중국에서 작동하는 별개의 AI 에이전트 집단이 습득했을 가능성이 제기됐다. 기존에는 같은 집단에 속한 에이전트…",
+          "category": "AI"
+        },
+        {
+          "title": "텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217904",
+          "summary": "텐센트가 LLM의 추론 속도를 높이는 투기적 디코딩(Speculative Decoding) 기술 'DFly2'를 오픈소스로 공개했다. 기존 모델의 연산 정보를 재사용해 GPU 메모리 부담을 줄이는 것이 핵심으로, 긴…",
+          "category": "AI"
+        },
+        {
+          "title": "와포, AI 브라우저 '스노피' 출시...웹 업무 자동화·코딩 지원",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217924",
+          "summary": "AI 전문 와포(대표 노두호)가 웹 검색부터 쇼핑, 예약, 문서 작성, 코딩까지 자연어 명령으로 처리하는 AI 브라우저를 선보였다.와포는 AI 에이전트를 탑재한 '스노피 브라우저(SnowPea Browser)'를 출…",
+          "category": "AI"
+        },
+        {
+          "title": "중국 AI 관련주 폭락에도 신생 연구소에 뭉칫돈...역대 최대 5조 투자",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217907",
+          "summary": "중국 AI 관련주가 폭락하고 첨단 반도체 확보마저 어려워진 가운데 신생 AI 연구소에는 사상 최대 규모의 투자금이 몰리고 있다. AI 산업 전반에 대한 투자 열기가 식었지만, 새로운 기술적 돌파구를 마련할 차세대 연…",
+          "category": "AI"
+        },
+        {
+          "title": "30일부터 '2026 소프트웨어 주간' 열려…13개 행사에 2만5000명 몰린다",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217880",
+          "summary": "올 한해를 마감하고 내년을 전망하는 'AI·소프트웨어의 향연'이 열린다.과학기술정보통신부는 30일부터 12월4일까지 서울 코엑스와 엘타워 등에서 'AI 경쟁력의 기반, 소프트웨어 대약진'을 주제로 한 '2026 소프…",
+          "category": "AI"
+        }
+      ]
+    },
+    {
+      "name": "ZDNet Korea",
+      "items": [
+        {
+          "title": "글로벌 클라우드 최대 축제 열린다…'AWS 리인벤트 2026' 개막",
+          "url": "https://zdnet.co.kr/view/?no=20261130111324",
+          "summary": "[지디넷코리아][라스베이거스(미국)=한정호 기자] 아마존웹서비스(AWS)가 미국 라스베이거스에서 인공지능(AI) 인프라부터 기업용 AI 에이전트까지 아우르는 차세대 클라우드 기술을 선보인다.글로벌 클라우드 기업 간…",
+          "category": "AI"
+        },
+        {
+          "title": "아마존, 자체 AI 칩 외부 판매 추진…엔비디아에 도전장",
+          "url": "https://zdnet.co.kr/view/?no=20261130101041",
+          "summary": "[지디넷코리아]아마존이 내부 클라우드 데이터센터에서만 제공하던 자체 인공지능(AI) 칩을 외부 기업에 직접 판매한다. 클라우드 서비스를 넘어 AI 반도체 시장에 본격 진출하며 엔비디아 중심 시장 구도에 도전한다.30…",
+          "category": "AI"
+        },
+        {
+          "title": "두베, 고가 GPU 없이도 AI 코딩…노타와 모델 경량화 기술 협력",
+          "url": "https://zdnet.co.kr/view/?no=20261130113248",
+          "summary": "[지디넷코리아]금융 솔루션 기업 두베가 인공지능(AI) 기업 노타AI(이하 노타)와 손잡고, 기업이 그래픽처리장치(GPU) 등 고가 장비를 갖추지 않아도 AI 코딩을 할 수 있는 서비스를 제공한다. 두베는 노타와 모…",
+          "category": "AI"
+        },
+        {
+          "title": "태니엄, AI 가시성 솔루션 '에이전트사이트' 출시…숨은 에이전트 포착",
+          "url": "https://zdnet.co.kr/view/?no=20261130115529",
+          "summary": "[지디넷코리아]태니엄(Tanium)이 17일(현지시간) 기업 기기에서 실행되는 인공지능(AI) 에이전트와 AI 모델을 찾아내는 '에이전트사이트(AgentSight)'를 출시했다고 30일 밝혔다.태니엄은 미국 라스베이…",
+          "category": "AI"
+        },
+        {
+          "title": "\"구글 AI가 달라졌다\"…제미나이 성능 도약 비결은",
+          "url": "https://zdnet.co.kr/view/?no=20261130083007",
+          "summary": "[지디넷코리아]구글 인공지능(AI)을 향한 평가가 달라지고 있다. 최근 선보인 제미나이 4 시리즈가 코딩과 추론 등 주요 성능 평가에서 최상위권에 오르며 오픈AI, 앤트로픽과 치열한 선두 경쟁을 벌이고 있다.30일…",
+          "category": "AI"
+        }
+      ]
+    }
+  ]
+}
