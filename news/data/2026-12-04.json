@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-04",
+  "label": "오늘의 브리프",
+  "pick": "",
+  "sources": [
+    {
+      "name": "AI타임스",
+      "items": [
+        {
+          "title": "순천대, 기업 자체 서버서 작동하는 AI 개발…대학·기업 GPU 공동 활용 구상",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218086",
+          "summary": "국립순천대학교가 기업 내부 서버에서도 문서 작성과 업무 자동화 등을 수행할 수 있는 AI 플랫폼을 자체 개발했다. 지난 5월 대학 AI 서비스를 협력기업에 개방한다고 안내한 데 이어 이번에는 GPU를 기업 업무에 우…",
+          "category": "AI"
+        },
+        {
+          "title": "구름, 군 실무자 97명에 AI 개발 교육...5일 만에 웹서비스 97개 제작",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218093",
+          "summary": "엔터프라이즈 AI 플랫폼 전문 구름(대표 이상규)은 성균관대학교와 군인 및 군무원 97명을 대상으로 AI를 활용한 업무 자동화와 웹서비스 개발 교육을 진행했다고 4일 밝혔다. 교육생 대부분은 코딩 경험이 없었으나,…",
+          "category": "AI"
+        },
+        {
+          "title": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218106",
+          "summary": "네이버·쿠팡·무신사 등 국내 대형 플랫폼 기업들이 AI 에이전트 '피클'의 접근을 제한하는 사례가 잇따르고 있다. 오는 15일 대국민 AI 서비스 '모두의 AI' 출시를 앞둔 정부도 피클 접속 허용 여부를 놓고 고심…",
+          "category": "AI"
+        },
+        {
+          "title": "미니맥스, 중국산 AI 칩에 최적화한 'M4' 공개...2조7400억 매개변수",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218100",
+          "summary": "미니맥스가 중국산 AI 반도체에 최적화한 2조7400억개 매개변수 규모의 초대형 모델을 선보였다. 미국의 반도체 수출 규제로 첨단 AI 칩 확보가 어려운 상황에서도 모델 아키텍처와 추론 기술 개선을 통해 엔비디아 G…",
+          "category": "AI"
+        },
+        {
+          "title": "MS, 1시간 음성을 6초 만에 텍스트로...'MAI 트랜스크라이브 2.5' 공개",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218121",
+          "summary": "마이크로소프트(MS)가 1시간 분량의 음성을 6초 이내에 텍스트로 변환하는 자체 AI 모델을 공개했다. 처리 속도는 경쟁 모델의 최대 8.7배에 달하며, 다국어 음성 인식 정확도 평가에서도 구글과 오픈AI 등의 모델…",
+          "category": "AI"
+        }
+      ]
+    },
+    {
+      "name": "ZDNet Korea",
+      "items": [
+        {
+          "title": "메타, 스마트워치 개발 재개…AI 에이전트 '뮤즈' 탑재",
+          "url": "https://zdnet.co.kr/view/?no=20261204090751",
+          "summary": "[지디넷코리아]메타가 스마트워치 개발 계획을 재개했다. 인공지능(AI) 에이전트 '뮤즈'를 중심으로 하드웨어 전략을 재편하면서 애플 아이폰과 유사한 형태의 기기 개발 가능성도 열어둬 주목된다.맥루머스 등 외신은 3일…",
+          "category": "AI"
+        },
+        {
+          "title": "인텔, 'EMIB-T' 내년 양산 본격화...메모리 빅3와 검증 완료",
+          "url": "https://zdnet.co.kr/view/?no=20261204143035",
+          "summary": "[지디넷코리아]인텔이 대면적 인공지능(AI) 반도체를 위한 최첨단 패키징 'EMIB-T'의 첫 고객사 설계를 마치고, 내년 본격적인 양산에 나선다. 삼성전자·SK하이닉스·마이크론 등 메모리 3사와의 고대역폭메모리(H…",
+          "category": "Hardware"
+        },
+        {
+          "title": "DomoAI &apos;InkoAI Agent&apos;, 노래로 뮤직비디오 만드는 스킬 출시",
+          "url": "https://zdnet.co.kr/view/?no=20261204191003",
+          "summary": "[지디넷코리아]싱가포르, 2026년 12월 4일 /PRNewswire/ -- 전 세계 600만 명 이상의 크리에이터가 사용하는 AI 영상 플랫폼 DomoAI가 크리에이티브 어시스턴트 'InkoAI Agent'에 뮤직…",
+          "category": "AI"
+        },
+        {
+          "title": "\"AIDC 세액공제, 반도체 수준으로 높여야\"",
+          "url": "https://zdnet.co.kr/view/?no=20261204172653",
+          "summary": "[지디넷코리아]AI 데이터센터(AIDC) 구축 경쟁이 본격화하는 가운데 한국이 투자를 유치하려면 세액공제율을 반도체 수준으로 높이고, 코로케이션 AIDC에도 지원을 확대해야 한다는 주장이 나왔다. 대규모 AIDC에…",
+          "category": "AI"
+        },
+        {
+          "title": "기술의 GAC, 세계를 잇다: 2026 글로벌 인공지능 제조전자 박람회서 세계적 수준의 GAC 스마트 제조 품질 선보여",
+          "url": "https://zdnet.co.kr/view/?no=20261204171002",
+          "summary": "[지디넷코리아]마카오 2026년 12월 4일 /PRNewswire/ -- 12월 3일 마카오 코타이 엑스포(Cotai Expo)에서 2026 글로벌 인공지능 제조전자 박람회(AIE 2026)가 개막했다. GAC 인터…",
+          "category": "AI"
+        }
+      ]
+    }
+  ]
+}
