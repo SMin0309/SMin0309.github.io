@@ -106,9 +106,9 @@
 
   .choices {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
-    max-width: 720px;
+    max-width: 1040px;
     width: 100%;
     animation: fadeUp 0.8s ease 0.15s backwards;
   }
@@ -185,7 +185,12 @@
     to { opacity: 1; transform: translateY(0); }
   }
 
+  @media (max-width: 900px) {
+    .choices { grid-template-columns: 1fr 1fr; max-width: 720px; }
+    .choices .choice:last-child { grid-column: 1 / -1; }
+  }
   @media (max-width: 600px) {
+    .choices .choice:last-child { grid-column: auto; }
     .hero h1 { font-size: 2rem; }
     .choices { grid-template-columns: 1fr; }
     .choice { min-height: auto; padding: 24px; }
@@ -208,13 +213,20 @@
 <div class="choices">
   <a href="portfolio/index.html" class="choice">
     <div class="label">// 01</div>
-    <h2>Portfolio</h2>
-    <div class="desc">프로젝트, 기술 스택, 경력. 백엔드 개발자로서의 작업과 WelfareGraph(GraphRAG) 개인 프로젝트.</div>
+    <h2>백엔드 포트폴리오</h2>
+    <div class="desc">Java/Spring SI 실무 프로젝트, 기술 스택, 경력. 국방·대학 행정 시스템 백엔드와 WelfareGraph(GraphRAG) 개인 프로젝트.</div>
+    <div class="arrow">Enter →</div>
+  </a>
+
+  <a href="ai-portfolio/index.html" class="choice">
+    <div class="label">// 02</div>
+    <h2>AI 포트폴리오</h2>
+    <div class="desc">ComfyUI 기반 NPC 생성·도트 변환 파이프라인, GraphRAG Q&amp;A, AI 증시 브리핑 등 LLM·생성 AI 서비스 프로젝트.</div>
     <div class="arrow">Enter →</div>
   </a>
 
   <a href="news/index.html" class="choice">
-    <div class="label">// 02</div>
+    <div class="label">// 03</div>
     <h2>News</h2>
     <div class="desc">매일 자동 갱신되는 개발 / AI 트렌드 큐레이션. GeekNews · 요즘IT · AI타임스 · ZDNet Korea.</div>
     <div class="arrow">Enter →</div>

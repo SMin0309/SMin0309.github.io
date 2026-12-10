@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>윤석민 | AI Portfolio</title>
+<meta name="description" content="AI 서비스 개발자 윤석민의 포트폴리오. ComfyUI 기반 NPC 생성·도트 변환 파이프라인, GraphRAG Q&amp;A, AI 증시 브리핑." />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="윤석민 | AI Portfolio" />
+<meta property="og:description" content="ComfyUI 생성 파이프라인 · GraphRAG · LLM 서비스 프로젝트를 소개합니다." />
+<meta property="og:image" content="https://smin0309.github.io/ai-portfolio/assets/charsheet.webp" />
+<meta property="og:url" content="https://smin0309.github.io/ai-portfolio/" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="윤석민 | AI Portfolio" />
+<meta name="twitter:description" content="AI Service Developer · LLM · ComfyUI · GraphRAG" />
+<meta name="twitter:image" content="https://smin0309.github.io/ai-portfolio/assets/charsheet.webp" />
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%239f7aea'/%3E%3Cstop offset='100%25' stop-color='%23d6bcfa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Ctext x='50' y='65' font-family='Arial,sans-serif' font-size='52' font-weight='700' text-anchor='middle' fill='white'%3ESM%3C/text%3E%3C/svg%3E" />
+<style>
+  :root {
+    --bg: #0d0a1a;
+    --bg-2: #14102a;
+    --card: #1a1530;
+    --card-hover: #221a3d;
+    --border: #2d2451;
+    --border-glow: #4a3a8a;
+    --text: #f0ebff;
+    --muted: #a89cd1;
+    --accent: #b794f6;
+    --accent2: #d6bcfa;
+    --accent3: #9f7aea;
+    --tag: #2d2451;
+  }
+  :root[data-theme="light"] {
+    --bg: #fbfaff;
+    --bg-2: #f5f0ff;
+    --card: #ffffff;
+    --card-hover: #faf6ff;
+    --border: #e4d7ff;
+    --border-glow: #a78bfa;
+    --text: #1e1338;
+    --muted: #5b4b7e;
+    --accent: #7c3aed;
+    --accent2: #6d28d9;
+    --accent3: #5b21b6;
+    --tag: #f0e9ff;
+  }
+  :root[data-theme="light"] body {
+    background-image:
+      radial-gradient(ellipse at top left, rgba(124, 58, 237, 0.08), transparent 50%),
+      radial-gradient(ellipse at bottom right, rgba(167, 139, 250, 0.10), transparent 50%);
+  }
+  :root[data-theme="light"] nav.topnav {
+    background: rgba(251, 250, 255, 0.85);
+    border-bottom: 1px solid #e4d7ff;
+  }
+  :root[data-theme="light"] .card {
+    box-shadow: 0 1px 3px rgba(124, 58, 237, 0.04), 0 4px 12px rgba(124, 58, 237, 0.04);
+  }
+  :root[data-theme="light"] .card:hover {
+    box-shadow: 0 8px 32px rgba(124, 58, 237, 0.15);
+    border-color: var(--accent);
+  }
+  :root[data-theme="light"] .featured {
+    background: linear-gradient(135deg, rgba(124, 58, 237, 0.06), rgba(167, 139, 250, 0.03));
+    border: 1px solid #c4a8f5;
+    box-shadow: 0 8px 32px rgba(124, 58, 237, 0.08);
+  }
+  :root[data-theme="light"] .stat {
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgba(124, 58, 237, 0.06);
+  }
+  :root[data-theme="light"] .tech-item {
+    background: #ffffff;
+    box-shadow: 0 1px 2px rgba(124, 58, 237, 0.04);
+  }
+  :root[data-theme="light"] .tag {
+    background: rgba(124, 58, 237, 0.08);
+    color: var(--accent3);
+    border: 1px solid rgba(124, 58, 237, 0.15);
+  }
+  :root[data-theme="light"] header .profile-img {
+    filter: drop-shadow(0 0 24px rgba(124, 58, 237, 0.3));
+  }
+  :root[data-theme="light"] .stack-grid {
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgba(124, 58, 237, 0.06);
+  }
+  :root[data-theme="light"] .copy-btn img {
+    filter: invert(28%) sepia(85%) saturate(2200%) hue-rotate(258deg) brightness(95%);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+    background: var(--bg);
+    background-image:
+      radial-gradient(ellipse at top left, rgba(159, 122, 234, 0.15), transparent 50%),
+      radial-gradient(ellipse at bottom right, rgba(183, 148, 246, 0.12), transparent 50%),
+      radial-gradient(ellipse at center, rgba(45, 36, 81, 0.3), transparent 70%);
+    background-attachment: fixed;
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+  .container { max-width: 880px; margin: 0 auto; padding: 60px 24px; }
+
+  .scroll-progress {
+    position: fixed;
+    top: 0; left: 0;
+    height: 3px;
+    width: 0%;
+    background: linear-gradient(90deg, var(--accent3), var(--accent), var(--accent2));
+    z-index: 200;
+    transition: width 0.1s ease-out;
+    box-shadow: 0 0 10px rgba(183, 148, 246, 0.6);
+  }
+
+  .fade-section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .fade-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  nav.topnav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(13, 10, 26, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  nav.topnav .nav-inner {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  nav.topnav .logo {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--text);
+    text-decoration: none;
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  nav.topnav .logo::before { content: "> "; color: var(--accent); }
+  nav.topnav ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+  }
+  nav.topnav ul a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.2s;
+    position: relative;
+  }
+  nav.topnav ul a:hover { color: var(--accent2); }
+  nav.topnav ul a::after {
+    content: "";
+    position: absolute;
+    left: 0; bottom: -4px;
+    width: 0; height: 2px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    transition: width 0.25s;
+  }
+  nav.topnav ul a:hover::after { width: 100%; }
+  .theme-btn {
+    background: rgba(183, 148, 246, 0.1);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 4px 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.2s;
+    line-height: 1;
+  }
+  .theme-btn:hover {
+    background: rgba(183, 148, 246, 0.25);
+    transform: rotate(20deg);
+  }
+  @media (max-width: 600px) {
+    nav.topnav ul { gap: 14px; }
+    nav.topnav ul a { font-size: 0.82rem; }
+    nav.topnav .nav-inner { padding: 12px 18px; }
+  }
+
+  .tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .tech-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    color: var(--text);
+    transition: all 0.2s;
+  }
+  .tech-item:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    background: var(--card-hover);
+  }
+  .tech-item img {
+    width: 18px;
+    height: 18px;
+  }
+  .tech-category {
+    margin-bottom: 18px;
+  }
+  .tech-category .cat-label {
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  header {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 40px;
+    margin-bottom: 56px;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    position: relative;
+  }
+  header .profile-img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    flex-shrink: 0;
+    filter: drop-shadow(0 0 24px rgba(159, 122, 234, 0.5));
+    transition: transform 0.3s, filter 0.3s;
+  }
+  header .profile-img:hover {
+    transform: scale(1.05) translateY(-2px);
+    filter: drop-shadow(0 0 36px rgba(183, 148, 246, 0.7));
+  }
+  header .info { flex: 1; min-width: 0; }
+  header h1 {
+    font-size: 2.4rem;
+    color: var(--text);
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+    font-weight: 700;
+  }
+  header h1 .accent { color: var(--accent); }
+  header .role {
+    color: var(--muted);
+    font-size: 1rem;
+    margin-bottom: 22px;
+  }
+  header .contact { display: flex; flex-wrap: wrap; gap: 18px; font-size: 0.92rem; color: var(--muted); }
+  header .contact a { color: var(--accent); text-decoration: none; transition: color 0.2s; }
+  header .contact a:hover { color: var(--accent2); }
+  .email-wrap { display: inline-flex; align-items: center; gap: 6px; }
+  .github-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--accent) !important;
+  }
+  .github-link svg { transition: transform 0.3s; }
+  .github-link:hover svg { transform: rotate(360deg); }
+  .copy-btn {
+    background: rgba(183, 148, 246, 0.1);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 4px 6px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+  }
+  .copy-btn img {
+    width: 14px;
+    height: 14px;
+    filter: invert(78%) sepia(28%) saturate(1500%) hue-rotate(220deg) brightness(95%);
+    display: block;
+  }
+  .copy-btn:hover {
+    background: rgba(183, 148, 246, 0.25);
+    border-color: var(--accent);
+    transform: translateY(-1px);
+  }
+
+  section { margin-bottom: 60px; }
+  h2 {
+    font-size: 1.25rem;
+    margin-bottom: 22px;
+    color: var(--text);
+    letter-spacing: -0.3px;
+    font-weight: 600;
+  }
+  h2::before {
+    content: "# ";
+    color: var(--accent);
+    font-weight: 400;
+  }
+  h3 { font-size: 1.08rem; margin-bottom: 6px; color: var(--text); }
+
+  .about p { color: var(--muted); font-size: 0.96rem; }
+  .about strong { color: var(--accent2); }
+
+  .stack-grid {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 14px 20px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px 28px;
+  }
+  .stack-grid .label { color: var(--accent); font-weight: 600; font-size: 0.92rem; }
+  .stack-grid .value { color: var(--text); font-size: 0.92rem; }
+
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+  .tag {
+    background: rgba(183, 148, 246, 0.12);
+    color: var(--accent2);
+    font-size: 0.78rem;
+    padding: 4px 11px;
+    border-radius: 12px;
+    border: 1px solid rgba(183, 148, 246, 0.2);
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px 26px;
+    margin-bottom: 16px;
+    transition: all 0.25s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .card::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 3px;
+    height: 0;
+    background: linear-gradient(180deg, var(--accent), var(--accent3));
+    transition: height 0.3s;
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    border-color: var(--border-glow);
+    background: var(--card-hover);
+    box-shadow: 0 8px 32px rgba(159, 122, 234, 0.15);
+  }
+  .card:hover::before { height: 100%; }
+  .card .meta { color: var(--accent2); font-size: 0.85rem; margin-bottom: 14px; opacity: 0.85; }
+  .card ul { list-style: none; padding-left: 0; }
+  .card ul li {
+    color: var(--text);
+    font-size: 0.93rem;
+    padding-left: 14px;
+    position: relative;
+    margin-bottom: 4px;
+  }
+  .card ul li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+
+  .featured {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 10px;
+    padding: 28px 30px;
+    margin-bottom: 24px;
+  }
+  .featured h3 {
+    font-size: 1.3rem;
+    margin-bottom: 4px;
+    color: var(--text);
+  }
+  .featured .subtitle {
+    color: var(--accent2);
+    font-size: 0.92rem;
+    margin-bottom: 18px;
+    opacity: 0.9;
+  }
+  .featured .desc {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-bottom: 18px;
+    line-height: 1.7;
+  }
+  .featured .desc strong { color: var(--accent2); }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .stat {
+    background: rgba(13, 10, 26, 0.5);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 12px;
+    text-align: center;
+  }
+  .stat .num {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  .stat .lbl {
+    color: var(--muted);
+    font-size: 0.75rem;
+    margin-top: 4px;
+  }
+  .screenshots {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 18px 0;
+  }
+  .screenshots-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .screenshots img {
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    transition: transform 0.3s, border-color 0.3s;
+    cursor: pointer;
+  }
+  .screenshots img:hover {
+    transform: scale(1.02);
+    border-color: var(--accent);
+  }
+  .featured ul { list-style: none; padding-left: 0; margin-bottom: 18px; }
+  .featured ul li {
+    color: var(--text);
+    font-size: 0.92rem;
+    padding-left: 18px;
+    position: relative;
+    margin-bottom: 6px;
+  }
+  .featured ul li::before {
+    content: "✦";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+  .links { display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 500;
+    transition: all 0.2s;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--accent3), var(--accent));
+    color: #fff;
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(159, 122, 234, 0.4); }
+  .btn-secondary {
+    background: transparent;
+    color: var(--accent2);
+    border: 1px solid var(--border-glow);
+  }
+  .btn-secondary:hover { background: rgba(183, 148, 246, 0.1); }
+
+  .sub-project {
+    padding: 14px 0;
+    border-top: 1px dashed var(--border);
+    margin-top: 4px;
+  }
+  .sub-project:first-of-type { margin-top: 14px; }
+  .sub-title {
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .sub-meta {
+    color: var(--muted);
+    font-size: 0.82rem;
+    margin-bottom: 10px;
+  }
+  .sub-project ul { margin-bottom: 0; }
+  .badge {
+    font-size: 0.7rem;
+    padding: 2px 8px;
+    border-radius: 5px;
+    margin-left: 6px;
+    vertical-align: middle;
+    font-weight: 500;
+  }
+  .badge-new {
+    color: var(--accent);
+    background: rgba(183, 148, 246, 0.15);
+  }
+  .badge-maint {
+    color: var(--muted);
+    background: rgba(168, 156, 209, 0.12);
+  }
+
+  .career-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.93rem;
+  }
+  .career-row:last-child { border-bottom: none; }
+  .career-row .period { color: var(--muted); font-size: 0.85rem; }
+
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  @media (max-width: 600px) {
+    .two-col { grid-template-columns: 1fr; }
+    .stack-grid { grid-template-columns: 1fr; gap: 4px 0; padding: 18px 20px; }
+    .stack-grid .label { margin-top: 8px; }
+    .tech-item { font-size: 0.82rem; padding: 6px 11px; }
+    header { flex-direction: column; text-align: center; gap: 16px; }
+    header .profile-img { width: 140px; height: 140px; }
+    header h1 { font-size: 1.8rem; }
+    header .contact { justify-content: center; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .screenshots, .screenshots-4 { grid-template-columns: 1fr 1fr; }
+    .featured { padding: 22px 20px; }
+    .featured h3 { font-size: 1.2rem; }
+  }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.82rem;
+    padding-top: 32px;
+    border-top: 1px solid var(--border);
+  }
+  .lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(13, 10, 26, 0.92);
+    backdrop-filter: blur(8px);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    cursor: zoom-out;
+    animation: fadeIn 0.2s ease;
+  }
+  .lightbox.show { display: flex; }
+  .lightbox img {
+    max-width: 95%;
+    max-height: 95vh;
+    border-radius: 8px;
+    border: 1px solid var(--border-glow);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  }
+  .lightbox-close {
+    position: absolute;
+    top: 24px; right: 32px;
+    color: var(--text);
+    font-size: 2rem;
+    cursor: pointer;
+    background: none;
+    border: none;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+  }
+  .lightbox-close:hover { opacity: 1; }
+  .lightbox-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(26, 21, 48, 0.75);
+    border: 1px solid var(--border-glow);
+    color: var(--text);
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.85;
+    transition: all 0.2s;
+    backdrop-filter: blur(8px);
+    z-index: 1;
+  }
+  .lightbox-nav:hover {
+    opacity: 1;
+    background: var(--accent3);
+    transform: translateY(-50%) scale(1.1);
+  }
+  .lightbox-nav.prev { left: 24px; }
+  .lightbox-nav.next { right: 24px; }
+  .lightbox-nav.hidden { display: none; }
+  .lightbox-counter {
+    position: absolute;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-family: ui-monospace, monospace;
+    background: rgba(26, 21, 48, 0.75);
+    padding: 6px 14px;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    backdrop-filter: blur(8px);
+  }
+  @media (max-width: 600px) {
+    .lightbox-nav { width: 42px; height: 42px; font-size: 1.2rem; }
+    .lightbox-nav.prev { left: 8px; }
+    .lightbox-nav.next { right: 8px; }
+  }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+  .toast {
+    position: fixed;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: linear-gradient(135deg, var(--accent3), var(--accent));
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    box-shadow: 0 8px 32px rgba(159, 122, 234, 0.4);
+    opacity: 0;
+    transition: all 0.3s ease;
+    z-index: 10000;
+    pointer-events: none;
+  }
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  footer span {
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  /* ===== AI 포트폴리오 전용 ===== */
+  .pipe {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 18px 0 20px;
+  }
+  .st {
+    background: rgba(13, 10, 26, 0.5);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: border-color 0.2s;
+  }
+  .st:hover { border-color: var(--accent); }
+  .st .k {
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    color: var(--accent);
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+  }
+  .st b { font-size: 0.95rem; color: var(--text); }
+  .st small { color: var(--muted); font-size: 0.8rem; line-height: 1.5; margin-top: auto; }
+  .st.wide { grid-column: 1 / -1; }
+  .code {
+    font: 0.8rem/1.55 ui-monospace, "SF Mono", Consolas, monospace;
+    background: rgba(183, 148, 246, 0.08);
+    border: 1px solid rgba(183, 148, 246, 0.18);
+    color: var(--accent2);
+    border-radius: 6px;
+    padding: 10px 12px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .st .img {
+    display: grid;
+    place-items: center;
+    background: #7f7f7f;
+    border-radius: 6px;
+    overflow: hidden;
+    min-height: 160px;
+    cursor: zoom-in;
+  }
+  .st .img img { max-height: 240px; width: auto; max-width: 100%; display: block; }
+  .st.wide .img img { max-height: 320px; }
+  .st .img.light { background: rgba(183, 148, 246, 0.08); }
+  .px img { image-rendering: pixelated; }
+
+  .gal { display: grid; gap: 12px; margin: 18px 0; }
+  .gal figure {
+    margin: 0;
+    background: rgba(13, 10, 26, 0.5);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+  }
+  .gal figure img { width: 100%; display: block; border-radius: 6px; cursor: zoom-in; }
+  .gal figcaption { color: var(--muted); font-size: 0.8rem; margin-top: 8px; }
+  .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .trio img { background: #f48fb1; }
+  .strip6 img { image-rendering: pixelated; background: #7f7f7f; }
+
+  .graph {
+    background: rgba(13, 10, 26, 0.5);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    margin: 18px 0;
+  }
+  .graph svg { width: 100%; max-width: 520px; margin: 0 auto; height: auto; display: block; }
+  .graph text { font: 600 13px -apple-system, "Segoe UI", "Noto Sans KR", sans-serif; fill: var(--text); }
+  .graph .lab { font-weight: 400; fill: var(--muted); font-size: 12px; }
+
+  .stats-3 { grid-template-columns: repeat(3, 1fr); }
+  .mini-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .mini-grid .card { margin-bottom: 0; }
+  .mini-grid .card p { color: var(--muted); font-size: 0.9rem; }
+
+  :root[data-theme="light"] .st,
+  :root[data-theme="light"] .gal figure,
+  :root[data-theme="light"] .graph {
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgba(124, 58, 237, 0.06);
+  }
+  :root[data-theme="light"] .code { background: rgba(124, 58, 237, 0.06); color: var(--accent3); }
+
+  @media (max-width: 600px) {
+    .pipe, .mini-grid { grid-template-columns: 1fr; }
+    .stats-3 { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="scroll-progress" id="scroll-progress"></div>
+
+<nav class="topnav">
+  <div class="nav-inner">
+    <a href="../index.html" class="logo">SMin0309</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#npc">NPC Studio</a></li>
+      <li><a href="#projects">Project</a></li>
+      <li><a href="#career">Career</a></li>
+      <li><a href="../portfolio/index.html">Backend</a></li>
+      <li><a href="../index.html">Home</a></li>
+      <li><button class="theme-btn" onclick="toggleTheme()" title="테마 전환" id="theme-btn">🌙</button></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container" id="top">
+
+  <header>
+    <img src="../images/profile.png" alt="윤석민" class="profile-img" />
+    <div class="info">
+      <h1>윤석민<span class="accent">.</span></h1>
+      <div class="role">AI Service Developer · LLM · GraphRAG · ComfyUI Pipeline</div>
+      <div class="contact">
+        <span class="email-wrap">
+          <a href="mailto:min030900@naver.com">min030900@naver.com</a>
+          <button class="copy-btn" onclick="copyEmail(event)" title="이메일 복사">
+            <img src="../images/copy-icon.png" alt="copy" />
+          </button>
+        </span>
+        <a href="https://github.com/SMin0309" target="_blank" class="github-link">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.4 3-.405 1.02.005 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          SMin0309
+        </a>
+        <span>010-3329-3090</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="fade-section about" id="about">
+    <h2>About</h2>
+    <p>Java/Spring SI 경력 약 2년 2개월 위에 <strong>LLM·GraphRAG 서비스</strong>와 <strong>ComfyUI 생성 파이프라인</strong>을 직접 만들어 왔습니다. 모델 호출을 넘어, 제한된 GPU에서도 같은 품질을 다시 뽑아내는 파이프라인을 만드는 것이 목표입니다.</p>
+  </section>
+
+  <section class="fade-section" id="npc">
+    <h2>Featured · NPC Studio</h2>
+
+    <div class="featured">
+      <h3>NPC Studio <span class="badge badge-new">진행 중</span></h3>
+      <div class="subtitle">한글 한 줄에서 걷는 도트 캐릭터까지 · 2026.12 ~ · 개인 프로젝트 (1인)</div>
+      <div class="desc">
+        개발 중인 도트 게임 <strong>Ten Winters</strong>의 NPC 에셋을 <strong>RTX 5060(VRAM 8GB) 한 장</strong>으로 만들기 위해, ComfyUI를 생성 엔진으로 쓰는 도구를 직접 만들었습니다.
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat"><div class="num">8GB</div><div class="lbl">VRAM 한 장으로 이미지·영상 로컬 생성</div></div>
+        <div class="stat"><div class="num">24~36초</div><div class="lbl">SDXL 832×1216 한 장 (로그 기준)</div></div>
+        <div class="stat"><div class="num">45프레임</div><div class="lbl">Wan 2.2 걷기 루프, 회당 223~259초</div></div>
+        <div class="stat"><div class="num">5개</div><div class="lbl">직접 만든 ComfyUI 워크플로우</div></div>
+      </div>
+
+      <div class="pipe">
+        <div class="st"><span class="k">01 · 컨셉 입력 (예시)</span><b>한글로 캐릭터 설명</b>
+          <div class="code">검은 플리스 집업에 민트색 세로줄 잠옷 바지, 검은 슬리퍼 신은 20대 남자</div>
+          <small>로컬 웹 갤러리에서 입력. 기존 캐릭터는 “머리를 빨간색으로” 같은 수정 요청도 가능</small></div>
+        <div class="st"><span class="k">02 · 프롬프트 변환</span><b>Claude Code CLI → JSON</b>
+          <div class="code">1boy, black hair, (black jacket:1.4), zip-up, (mint green pants:1.3), (vertical stripes:1.2), black slippers</div>
+          <small>규칙 파일(prompt_rules.txt)로 태그 순서·가중치 상한 1.4·금지 태그를 고정</small></div>
+        <div class="st"><span class="k">03 · SDXL 생성</span><b>ComfyUI REST API</b>
+          <div class="img light"><img src="assets/hires.webp" alt="검은 재킷과 민트 줄무늬 바지를 입은 캐릭터 일러스트, Hires fix 결과" loading="lazy" onclick="openLightbox(this.src)"></div>
+          <small>그래프를 코드로 조립해 /prompt 큐 → /history 폴링 → /view 다운로드. 시드·프롬프트를 JSON으로 함께 저장</small></div>
+        <div class="st px"><span class="k">04 · 도트 변환</span><b>pixelize.py</b>
+          <div class="img"><img src="assets/hero_in.webp" alt="같은 캐릭터를 도트로 변환한 정면 스프라이트" loading="lazy" onclick="openLightbox(this.src)"></div>
+          <small>배경 제거(rembg) → 격자 샘플링 → 공통 84색 팔레트 → 1px 외곽선. 팔레트를 저장해 캐릭터 간 색감 통일</small></div>
+        <div class="st wide px"><span class="k">05 · 걷기 애니메이션</span><b>Wan 2.2 Image-to-Video</b>
+          <div class="img"><img src="assets/walk.webp" alt="도트 캐릭터가 제자리에서 걷는 45프레임 애니메이션" loading="lazy"></div>
+          <small>14B 모델을 GGUF Q3 양자화 + 4-step LoRA로 줄여 8GB에서 실행. 45프레임, 384×640, 회당 약 4분</small></div>
+      </div>
+
+      <ul>
+        <li><strong>캐릭터 일관성</strong> — 바뀌지 않는 체형·화풍·배경은 스타일 프리셋(styles.json)으로 고정하고, 캐릭터 프롬프트만 바꿔 ConditioningConcat으로 합침</li>
+        <li><strong>설정화 포즈 고정</strong> — 정면·비스듬·측면·후면 4방향 OpenPose 뼈대를 ControlNet(강도 0.8→0.9)으로 걸어, 프롬프트만으로 흔들리던 구도를 4번의 버전업으로 고정</li>
+        <li><strong>재현 가능성</strong> — 생성물마다 시드·프롬프트·샘플러 설정을 JSON으로 남겨, 같은 그림을 다시 뽑거나 ComfyUI에 끌어다 놓아 같은 그래프로 열 수 있게 함</li>
+        <li><strong>작업 흐름</strong> — 웹 갤러리의 생성 요청을 스레드 대기열로 처리, 생성 중에도 후보 비교·보관·중단 가능. CLI(gen / dot) 일괄 처리 지원</li>
+        <li><strong>8GB 한계</strong> — 영상 모델은 GGUF 양자화, 4-step 증류 LoRA, 부분 오프로딩 조합으로 VRAM 안에 맞춤</li>
+      </ul>
+
+      <div class="gal">
+        <figure><img src="assets/charsheet.webp" alt="같은 캐릭터를 정면, 비스듬, 측면, 후면으로 그린 설정화" loading="lazy" onclick="openLightbox(this.src)"><figcaption>설정화 워크플로우 v3 — OpenPose 4방향 포즈 고정 결과</figcaption></figure>
+        <figure><div class="trio"><img src="assets/blacksmith.webp" alt="대장장이 NPC 일러스트" loading="lazy" onclick="openLightbox(this.src)"><img src="assets/guard.webp" alt="창을 든 경비병 NPC 일러스트" loading="lazy" onclick="openLightbox(this.src)"><img src="assets/shopkeeper.webp" alt="상점 주인 NPC 일러스트" loading="lazy" onclick="openLightbox(this.src)"></div><figcaption>NPC Studio 초안 — 대장장이 · 경비병 · 상점 주인</figcaption></figure>
+        <figure class="strip6"><img src="assets/walk_strip.webp" alt="걷기 애니메이션에서 뽑은 여섯 프레임" loading="lazy" onclick="openLightbox(this.src)"><figcaption>Wan 2.2 걷기 루프 중 6프레임</figcaption></figure>
+      </div>
+
+      <div class="tags">
+        <span class="tag">Python</span><span class="tag">ComfyUI API</span><span class="tag">SDXL (Hassaku XL)</span><span class="tag">ControlNet OpenPose</span><span class="tag">LoRA</span><span class="tag">Wan 2.2 I2V</span><span class="tag">GGUF</span><span class="tag">Claude Code CLI</span><span class="tag">rembg</span><span class="tag">NumPy/SciPy</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="fade-section" id="projects">
+    <h2>AI Projects</h2>
+
+    <div class="featured">
+      <h3>복지나침반 (WelfareGraph)</h3>
+      <div class="subtitle">복지 공공데이터 GraphRAG Q&amp;A · 개인 프로젝트 (1인, 풀스택)</div>
+      <div class="desc">
+        일반 RAG가 놓치는 <strong>관계 탐색</strong>을 위해, LLM이 질문 의도를 분류하고 <strong>Cypher</strong>로 바꿔 지식그래프를 탐색하게 했습니다.
+      </div>
+
+      <div class="stats-grid stats-3">
+        <div class="stat"><div class="num">10.9만</div><div class="lbl">노드</div></div>
+        <div class="stat"><div class="num">13.7만</div><div class="lbl">관계</div></div>
+        <div class="stat"><div class="num">4,139</div><div class="lbl">LLM 추론 엣지</div></div>
+      </div>
+
+      <div class="graph" role="img" aria-label="질문이 LLM에서 Cypher로 바뀌어 Neo4j를 탐색하고 다시 자연어 답변이 되는 흐름">
+        <svg viewBox="0 0 460 300">
+          <defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="var(--accent)"/></marker></defs>
+          <g stroke="var(--accent)" stroke-width="2" fill="none" marker-end="url(#ar)">
+            <path d="M120 50H168"/><path d="M290 50H338"/><path d="M400 72V128"/><path d="M338 150H290"/><path d="M168 150H120"/><path d="M60 172V228"/>
+          </g>
+          <g fill="var(--card)" stroke="var(--border-glow)">
+            <rect x="10" y="28" width="110" height="44" rx="6"/><rect x="170" y="28" width="120" height="44" rx="6"/><rect x="340" y="28" width="110" height="44" rx="6"/>
+            <rect x="340" y="128" width="110" height="44" rx="6" fill="var(--accent3)" stroke="none"/><rect x="170" y="128" width="120" height="44" rx="6"/><rect x="10" y="128" width="110" height="44" rx="6"/>
+            <rect x="10" y="230" width="440" height="50" rx="6"/>
+          </g>
+          <text x="65" y="55" text-anchor="middle">자연어 질문</text>
+          <text x="230" y="55" text-anchor="middle">LLM 의도 분류</text>
+          <text x="395" y="55" text-anchor="middle">Cypher 생성</text>
+          <text x="395" y="155" text-anchor="middle" style="fill:#fff">Neo4j 탐색</text>
+          <text x="230" y="155" text-anchor="middle">LLM 설명 작성</text>
+          <text x="65" y="155" text-anchor="middle">SSE 스트리밍</text>
+          <text x="230" y="252" text-anchor="middle">5가지 결과 뷰</text>
+          <text x="230" y="270" text-anchor="middle" class="lab">카드 · 그룹 · 네트워크 · 표 · 텍스트</text>
+          <text x="400" y="104" class="lab" text-anchor="start" dx="8">실행</text>
+        </svg>
+      </div>
+
+      <ul>
+        <li>공공 API 5종을 통합해 복지·지역·법령·의료기관을 한 그래프에 담음</li>
+        <li>자격조건 텍스트를 LLM으로 분석해 복지 서비스 간 연계(LINKED_TO) 관계 자동 생성</li>
+        <li>카드·그룹·네트워크·표·텍스트 5가지 결과 뷰와 SSE 스트리밍으로 체감 응답 속도 약 70% 단축</li>
+      </ul>
+
+      <div class="tags">
+        <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Neo4j 5</span><span class="tag">Next.js 15</span><span class="tag">TypeScript</span><span class="tag">Ollama</span><span class="tag">GraphRAG</span><span class="tag">Text-to-Cypher</span><span class="tag">Docker</span><span class="tag">SSE</span>
+      </div>
+    </div>
+
+    <div class="featured">
+      <h3>증시한입 (StockBite) <span class="badge badge-new">Vibe Coding</span></h3>
+      <div class="subtitle">AI 증시 브리핑 PWA · 개인 프로젝트 (1인, Claude Code 바이브 코딩)</div>
+      <div class="desc">
+        Gemini는 웹 검색 없이 <strong>RSS·매크로·주가 데이터만</strong> 받아 요약·분석하도록 역할을 좁혀, 수집한 데이터 안에서만 답하게 했습니다.
+      </div>
+
+      <div class="stats-grid stats-3">
+        <div class="stat"><div class="num">1.5만+</div><div class="lbl">미국·한국 전 종목 적재</div></div>
+        <div class="stat"><div class="num">5개</div><div class="lbl">cron 스케줄</div></div>
+        <div class="stat"><div class="num">2곳</div><div class="lbl">분리 배포 (Railway, Vercel)</div></div>
+      </div>
+
+      <ul>
+        <li>종목별 뉴스를 자동 수집해 호재·중립·악재로 감성 태깅하고, 매일 AI 시장 브리핑 생성</li>
+        <li>VIX, WTI, 금, 미 10년물, DXY, 원달러, 공포탐욕지수를 한 대시보드에 모음</li>
+        <li>Supabase Auth + RLS로 인증·권한을 분리하고 무료/프리미엄 콘텐츠 분기</li>
+      </ul>
+
+      <div class="tags">
+        <span class="tag">Gemini 2.5</span><span class="tag">감성 분석</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">React</span><span class="tag">Python</span><span class="tag">Supabase RLS</span><span class="tag">FRED API</span><span class="tag">PWA</span><span class="tag">cron</span>
+      </div>
+    </div>
+
+    <div class="mini-grid">
+      <div class="card"><h3>대학 자비스</h3><div class="meta">네오테크벨류 · 2026.03~06 · 4인</div><p>LangChain·RAG·Neo4j와 Claude/GPT API로 만든 대학 행정 AI 어시스턴트. MVP 단계 개발에 참여했습니다.</p></div>
+      <div class="card"><h3>구매대행 자동화 <span class="badge badge-maint">개발 중</span></h3><div class="meta">개인 · 2026.11~</div><p>룰 + LLM 구조화 출력으로 판매 가능 상품을 판정하고 마진 반영 판매가를 계산합니다. LLM은 판정을 더 엄격하게만 바꿀 수 있게 설계했습니다.</p></div>
+      <div class="card"><h3>Ten Winters <span class="badge badge-maint">개발 중</span></h3><div class="meta">개인 · 2026.12~ · TypeScript, Phaser 3</div><p>조합형 디펜스 게임. 기획서와 CLAUDE.md로 AI 에이전트 작업 기준을 관리하고, Vitest 테스트와 직접 플레이로 검수합니다.</p></div>
+      <div class="card"><h3>Daily Tech Brief</h3><div class="meta">개인 · Python, GitHub Actions</div><p>매일 09시 4개 매체를 수집해 7개 카테고리로 분류하고 정적 페이지를 자동 배포합니다. 운영 비용 0원. <a href="../news/index.html" style="color:var(--accent)">Live →</a></p></div>
+    </div>
+  </section>
+
+  <section class="fade-section" id="career">
+    <h2>Career · 약 2년 2개월</h2>
+    <div class="card">
+      <div class="career-row"><div><strong>네오테크벨류</strong> (SI부서, 대리)<br><span class="period">대학 자비스 LLM 어시스턴트 · 전북과학대 시스템 고도화 (Java/Spring, Nexacro, CLAUDE.md 기반 AI 개발 환경 구성)</span></div><div class="period">2026.03~06</div></div>
+      <div class="career-row"><div><strong>프리랜서</strong><br><span class="period">가톨릭대 산학협력단 고도화 이어서 수행</span></div><div class="period">2025.10~12</div></div>
+      <div class="career-row"><div><strong>시우컴퍼니</strong> (SI 2팀, 사원)<br><span class="period">가톨릭대 산학협력단 고도화: Zeus 장비 연동 API, 구매-자산 통합관리, PL/SQL</span></div><div class="period">2025.06~09</div></div>
+      <div class="career-row"><div><strong>네오위드넷</strong> (국방1팀, 사원)<br><span class="period">국방인사정보체계 성능개선(NCS 직무-직책 매핑) · 유지보수(26인 팀)</span></div><div class="period">2024.03~2025.05</div></div>
+    </div>
+  </section>
+
+  <section class="fade-section" id="stack">
+    <h2>Tech Stack</h2>
+    <div class="stack-grid">
+      <div class="label">AI / LLM</div><div class="value">LangChain, RAG, GraphRAG, Text-to-Cypher, Claude·GPT·Gemini API, Ollama, Claude Code</div>
+      <div class="label">생성 AI</div><div class="value">ComfyUI API, SDXL, ControlNet, LoRA, Wan 2.2 I2V, GGUF</div>
+      <div class="label">Backend</div><div class="value">Spring Boot, MyBatis, FastAPI, Node.js, SSE</div>
+      <div class="label">Frontend</div><div class="value">React, Next.js, Vue.js, Nexacro, WebSquare5</div>
+      <div class="label">Data</div><div class="value">Oracle PL/SQL, Neo4j, PostgreSQL</div>
+      <div class="label">DevOps</div><div class="value">Docker, GitLab, Jenkins, GitHub Actions</div>
+    </div>
+    <p style="color:var(--muted);font-size:0.88rem;margin-top:14px">경복대학교 IT보안과 졸업 · 쌍용교육센터 Java Full-Stack 과정 896시간 수료</p>
+  </section>
+
+  <footer>
+    © 2026 <span>윤석민</span> · Built with HTML &amp; hosted on GitHub Pages
+  </footer>
+</div>
+
+<div class="toast" id="toast">✓ 이메일이 복사되었습니다</div>
+
+<div class="lightbox" id="lightbox" onclick="if(event.target===this)closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()" aria-label="닫기">×</button>
+  <button class="lightbox-nav prev" id="lightbox-prev" onclick="event.stopPropagation();navLightbox(-1)" aria-label="이전">‹</button>
+  <img id="lightbox-img" src="" alt="확대 이미지" onclick="event.stopPropagation()" />
+  <button class="lightbox-nav next" id="lightbox-next" onclick="event.stopPropagation();navLightbox(1)" aria-label="다음">›</button>
+  <div class="lightbox-counter" id="lightbox-counter"></div>
+</div>
+
+<script>
+  let lbGallery = [];
+  let lbIndex = 0;
+
+  function openLightbox(src) {
+    const target = event && event.target;
+    const gallery = target && target.closest ? target.closest('.gal, .pipe') : null;
+    if (gallery) {
+      lbGallery = Array.from(gallery.querySelectorAll('img[onclick]')).map(i => i.src);
+      lbIndex = lbGallery.indexOf(src);
+      if (lbIndex < 0) lbIndex = 0;
+    } else {
+      lbGallery = [src];
+      lbIndex = 0;
+    }
+    renderLightbox();
+    document.getElementById('lightbox').classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function renderLightbox() {
+    document.getElementById('lightbox-img').src = lbGallery[lbIndex];
+    const total = lbGallery.length;
+    document.getElementById('lightbox-counter').textContent = total > 1 ? `${lbIndex + 1} / ${total}` : '';
+    document.getElementById('lightbox-prev').classList.toggle('hidden', total <= 1);
+    document.getElementById('lightbox-next').classList.toggle('hidden', total <= 1);
+  }
+  function navLightbox(delta) {
+    if (!lbGallery.length) return;
+    lbIndex = (lbIndex + delta + lbGallery.length) % lbGallery.length;
+    renderLightbox();
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('keydown', (e) => {
+    if (!document.getElementById('lightbox').classList.contains('show')) return;
+    if (e.key === 'Escape') closeLightbox();
+    else if (e.key === 'ArrowLeft') navLightbox(-1);
+    else if (e.key === 'ArrowRight') navLightbox(1);
+  });
+
+  // 스크롤 진행 바
+  const progress = document.getElementById('scroll-progress');
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement;
+    const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+    progress.style.width = pct + '%';
+  });
+
+  // 섹션 페이드인
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.05, rootMargin: '0px 0px -50px 0px' });
+  document.querySelectorAll('.fade-section').forEach(el => observer.observe(el));
+
+  // 다크/라이트 테마 토글
+  const savedTheme = localStorage.getItem('theme') || 'dark';
+  if (savedTheme === 'light') {
+    document.documentElement.setAttribute('data-theme', 'light');
+    document.getElementById('theme-btn').textContent = '☀';
+  }
+  function toggleTheme() {
+    const cur = document.documentElement.getAttribute('data-theme');
+    const next = cur === 'light' ? 'dark' : 'light';
+    if (next === 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+      document.getElementById('theme-btn').textContent = '☀';
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+      document.getElementById('theme-btn').textContent = '🌙';
+    }
+    localStorage.setItem('theme', next);
+  }
+
+  function showToast() {
+    const toast = document.getElementById('toast');
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 2000);
+  }
+  function copyEmail(e) {
+    e.preventDefault();
+    const email = 'min030900@naver.com';
+    navigator.clipboard.writeText(email).then(showToast).catch(() => {
+      const ta = document.createElement('textarea');
+      ta.value = email;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast();
+    });
+  }
+</script>
+</body>
+</html>
