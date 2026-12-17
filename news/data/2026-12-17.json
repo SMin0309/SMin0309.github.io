@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-17",
+  "label": "오늘의 브리프",
+  "pick": "",
+  "sources": [
+    {
+      "name": "AI타임스",
+      "items": [
+        {
+          "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
+          "summary": "구글이 소프트웨어 취약점 발견부터 해킹 가능성 검증, 보안 패치 작성까지 자동으로 처리하는 사이버 보안 특화 AI 모델을 출시했다. 주요 평가에서 앤트로픽의 비공개 모델 '클로드 미소스'까지 앞섰으며, 악용 가능성을…",
+          "category": "Security"
+        },
+        {
+          "title": "앤트로픽, 뒤늦게 '클로드로 로그인' 출시...외부 서비스 계정 연동",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218548",
+          "summary": "앤트로픽이 클로드 계정으로 외부 앱과 웹사이트에 로그인할 수 있는 기능을 출시했다. 구글과 애플은 물론 오픈AI도 이미 제공하는 기능으로, 지원 범위도 오픈AI에 비해 제한적이다.앤트로픽은 16일(현지시간) 공식 블…",
+          "category": "AI"
+        },
+        {
+          "title": "[AI리더의 서가]  AI 시대에 개발자가 알아야 할 인프라 구성 배포 with 클로드 코드",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218282",
+          "summary": "AI 시대에 개발자가 알아야 할 인프라 구성 배포 with 클로드 코드조훈 | 길벗2026년 6월 19일추천이유이 책은 클로드 코드를 활용해 자연어로 클라우드 인프라를 설계, 구축, 배포, 운영하는 방법을 실습 중심…",
+          "category": "AI"
+        },
+        {
+          "title": "메타, 개인용 AI 에이전트 '뮤즈' 윈도우 앱 출시...PC 직접 조작",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218506",
+          "summary": "메타가 PC를 직접 조작하고 사용자의 업무를 대신 수행하는 개인용 AI 에이전트 '뮤즈(Muse)'의 윈도우용 앱을 출시했다. 오픈AI와 구글도 최근 컴퓨터 조작 기능을 강화하며 개인용 AI 에이전트 시장의 경쟁이…",
+          "category": "AI"
+        },
+        {
+          "title": "오픈AI 'GPT-6 사이버', 기존 공격 실패하자 실시간으로 공격 방식 변경",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218523",
+          "summary": "오픈AI의 사이버 보안 특화 모델 'GPT-6 사이버(GPT-6 Cyber)'가 기존 공격 방식이 통하지 않는 환경에서 스스로 새로운 공격 방법을 찾아내는 데 성공했다. AI의 사이버 공격 능력이 취약점 발견과 공격…",
+          "category": "AI"
+        }
+      ]
+    },
+    {
+      "name": "ZDNet Korea",
+      "items": [
+        {
+          "title": "롯데이노베이트, 산업 특화 AI 통번역 플랫폼 출시…SaaS 사업 확대",
+          "url": "https://zdnet.co.kr/view/?no=20261217110026",
+          "summary": "[지디넷코리아]롯데이노베이트가 건설 현장에서 축적한 인공지능(AI) 통번역 기술을 앞세워 산업 특화 AI 시장 공략에 나섰다.롯데이노베이트는 통합 AI 플랫폼 '아이멤버'의 기술력을 기반으로 산업 특화 AI 통번역…",
+          "category": "AI"
+        },
+        {
+          "title": "현대오토에버 수장 1년 만에 교체…다음 승부처는 AI 인프라",
+          "url": "https://zdnet.co.kr/view/?no=20261217114156",
+          "summary": "[지디넷코리아]현대자동차그룹이 취임 1년도 채 되지 않은 현대오토에버 수장을 교체하고 삼성SDS에서 생성형 인공지능(AI) 사업을 이끌어온 외부 전문가를 전면에 배치했다.현대오토에버가 기존 그룹 IT·모빌리티 소프트…",
+          "category": "AI"
+        },
+        {
+          "title": "앵커노드·업스테이지, AI 게임 에셋 벤치마크 오픈소스로 공개",
+          "url": "https://zdnet.co.kr/view/?no=20261217114719",
+          "summary": "[지디넷코리아]앵커노드와 업스테이지가 인공지능(AI)이 게임 그래픽 제작 규격을 얼마나 정확하게 이해하고 결과물을 검수할 수 있는지 평가하는 기준을 마련했다. 게임사와 AI 모델 개발사가 이를 활용할 수 있도록 평가…",
+          "category": "AI"
+        },
+        {
+          "title": "PR 뉴스와이어, 지지통신 및 야후 재팬 뉴스 추가로 일본 배포 네트워크 확대",
+          "url": "https://zdnet.co.kr/view/?no=20261217121005",
+          "summary": "[지디넷코리아] 홍콩, 2026년 12월 17일 /PRNewswire/ -- PR 뉴스와이어(PR Newswire)가 오늘 일본 배포망에 지지통신(Jiji Press)과 야후 재팬 뉴스(Yahoo! JAPAN New…",
+          "category": "Etc"
+        },
+        {
+          "title": "AI가 기업 운영 방식 바꾼다…IBM \"2027년 조직·원가 구조 재편\"",
+          "url": "https://zdnet.co.kr/view/?no=20261217115050",
+          "summary": "[지디넷코리아]IBM은 새해 인공지능(AI)이 직원의 업무를 지원하는 도구에서 직접 업무를 수행하는 주체로 발전하면서 기업 운영 방식이 크게 바뀔 것으로 전망했다.AI 에이전트가 중간관리 업무를 맡으면서 조직 구조가…",
+          "category": "AI"
+        }
+      ]
+    }
+  ]
+}
